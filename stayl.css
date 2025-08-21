@@ -1,0 +1,32 @@
+*{
+    padding: 0;
+    margin: 0;
+    block-size: border-box;
+    text-decoration: none;
+    font-family: sans-serif;
+    color: inherit;
+    list-style: none;
+}
+
+body {
+    background: #454545;
+    color: #fff;
+}
+
+table{
+    background: #000;
+    width: 45%;
+    margin: 100 auto;
+    border-collapse: collapse;
+}
+
+td, th {
+    border: 1px solid#fff;
+    text-align: center;
+}
+
+ tr th:nth-child(ever){
+    background: rgb(251, 255, 0);
+
+
+}
